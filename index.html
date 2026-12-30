@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Participant accreditation</title>
+<link rel="stylesheet" href="style.css">
+<header><h1>Participant accreditation</h1><div id="saved">Records are saved on this computer.</div></header>
+<main>
+<section><div class="tot" id="tot"></div></section>
+<section><h2>By organisation</h2><div id="orgs"></div></section>
+<section><h2>Accredit a participant</h2>
+<div class="row"><input id="q" type="search" placeholder="Search name, phone, email or organisation"><select id="pick" aria-label="Participant"></select></div>
+<p id="msg" role="status"></p><div id="one"></div></section>
+<section><div class="row"><h2>Register</h2><select id="f"><option value="all">All records</option><option value="A">Accredited</option><option value="X">Absent</option><option value="">Pending</option></select><button id="xl">Export to Excel</button></div><table><thead><tr><th>Name<th>Organisation<th>LGA<th>Phone<th>Mark</tr></thead><tbody id="list"></tbody></table></section>
+<section><h2>Add a walk-in</h2><div class="row"><input id="an" placeholder="Full name"><input id="ap" placeholder="Phone number"><select id="ao"></select><input id="al" placeholder="LGA"><button id="add">Add participant</button></div></section>
+</main>
+<script src="data.js"></script>
+<script src="script.js"></script>
+</html>
